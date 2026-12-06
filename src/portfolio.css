@@ -831,9 +831,9 @@ body { background:#fff; font-size:17px; line-height:1.55; }
 .minimal-focus .focus-doodle { position:absolute; right:0; top:24px; width:52px; height:58px; margin:0; }
 .simple-profile { display:grid; grid-template-columns:220px minmax(0,620px); align-items:center; gap:clamp(36px,8vw,100px); padding-top:158px; padding-bottom:70px; }
 .simple-profile .profile-portrait { width:210px; height:auto; object-fit:contain; filter:none!important; }
-.simple-profile h1,.simple-contact h1 { margin:0 0 20px; font-size:clamp(42px,6vw,68px); font-weight:400; line-height:1.03; letter-spacing:-.055em; }
+.simple-profile h1,.simple-contact h1 { margin:0 0 20px; font-size:clamp(42px,6vw,68px); font-weight:700; line-height:1.03; letter-spacing:-.055em; }
 .simple-profile p,.simple-contact p { max-width:580px; margin:0 0 14px; font-size:17px; line-height:1.6; }
-.simple-profile .text-link { display:inline-block; margin-top:10px; text-decoration:underline; text-underline-offset:4px; }
+.simple-profile .text-link { display:inline-block; margin-top:10px; border-bottom:0; text-decoration:none; }
 .hand-period { display:inline-block; transform:rotate(8deg); }
 .minimal-experience { border:0; padding:22px 0; }
 .simple-contact { position:relative; min-height:0; padding-top:180px; padding-bottom:120px; }
@@ -866,7 +866,7 @@ main:has(.simple-contact) + .site-footer { margin-top:auto; }
 .hero-copy { display:block; max-width:none; }
 .hero-sketch { width:clamp(205px,25vw,320px); height:clamp(235px,31vw,370px); margin:0; object-fit:contain; }
 .minimal-experience>p { margin:0 0 10px; font-size:13px; }
-.minimal-experience .experience-section-title { display:flex; align-items:center; gap:10px; margin:0 0 12px; color:#000; font-size:clamp(28px,4vw,40px); font-weight:400; letter-spacing:-.04em; }
+.minimal-experience .experience-section-title { display:flex; align-items:center; gap:10px; margin:0 0 12px; color:#000; font-size:clamp(28px,4vw,40px); font-weight:600; letter-spacing:-.04em; }
 .experience-doodle { width:48px; height:38px; fill:none; stroke:#000; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; transform:rotate(-5deg); }
 .hero-heading .contact-button-doodle { display:inline-block; position:static; width:48px; height:24px; margin-left:8px; vertical-align:middle; }
 .experience-rows { margin-top:12px; }
