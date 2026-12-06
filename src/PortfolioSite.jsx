@@ -6,8 +6,7 @@ const experiences = [
     period: "2024 — NOW",
     status: "CURRENT",
     logo: "TK",
-    defaultImage: "/TENKI-DARK.png",
-    hoverImage: "/TENKI-HOVER.png",
+    defaultImage: "/tenki-sketch.png",
     company: "Tenki",
     role: "Senior Product Manager",
     copy: "Building developer infrastructure and AI products that make compute easier to access, run, and scale.",
@@ -18,8 +17,7 @@ const experiences = [
     period: "2021 — 2024",
     status: "COMPLETED",
     logo: "LX",
-    defaultImage: "/LUXOR-DARK.png",
-    hoverImage: "/LUXOR-HOVER.png",
+    defaultImage: "/luxor-sketch.png",
     company: "Luxor Technology",
     role: "Senior Product Manager",
     copy: "Joined as the first PM, leading core products and launching new ones from 0 to 1, including ASIC firmware.",
@@ -30,8 +28,7 @@ const experiences = [
     period: "2019 — 2021",
     status: "COMPLETED",
     logo: "SG",
-    defaultImage: "/SG-DARK.png",
-    hoverImage: "/SG-HOVER.png",
+    defaultImage: "/societe-generale-sketch.png",
     company: "Société Générale CIB",
     role: "Product Manager",
     copy: "Built developer-facing products and experiences while contributing to product exploration inside the innovation center.",
@@ -42,8 +39,7 @@ const experiences = [
     period: "2018 — 2019",
     status: "COMPLETED",
     logo: "BNP",
-    defaultImage: "/BNP-DARK.png",
-    hoverImage: "/BNP-HOVER.png",
+    defaultImage: "/bnp-paribas-sketch.png",
     company: "BNP Paribas Cardif",
     role: "Technical Project Manager",
     copy: "Built internal products and data systems to improve sales workflows and operational efficiency.",
@@ -128,74 +124,47 @@ function SectionRule({ label }) {
 function HveLogo() {
   return (
     <svg
-      viewBox="0 0 110 32"
+      viewBox="0 0 378 146"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
+      xmlnsXlink="http://www.w3.org/1999/xlink"
       role="img"
-      aria-label="HVE — Hayssem Vazquez-Elsayed"
+      aria-label="HVE logo"
       className="hve-logo-svg"
     >
-      <g className="hve-mark">
-        <line
-          x1="5"
-          y1="5"
-          x2="5"
-          y2="27"
-          stroke="currentColor"
-          strokeWidth="2.2"
-          strokeLinecap="round"
-        />
-        <line
-          x1="23"
-          y1="5"
-          x2="23"
-          y2="27"
-          stroke="currentColor"
-          strokeWidth="2.2"
-          strokeLinecap="round"
-        />
-        <line
-          x1="5"
-          y1="16"
-          x2="23"
-          y2="16"
-          stroke="currentColor"
-          strokeWidth="2.2"
-          strokeLinecap="round"
-        />
-        <polyline
-          points="5,7 14,23 23,7"
-          stroke="var(--amber)"
-          strokeWidth="2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-        <circle cx="14" cy="16" r="2.2" fill="var(--amber)" />
-      </g>
-      <g
-        className="hve-text"
-        stroke="currentColor"
-        strokeWidth="2.2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
-        <line x1="36" y1="7" x2="36" y2="25" />
-        <line x1="36" y1="16" x2="47" y2="16" />
-        <line x1="47" y1="7" x2="47" y2="25" />
-        <polyline points="54,7 62,25 70,7" />
-        <line x1="77" y1="7" x2="77" y2="25" />
-        <line x1="77" y1="7" x2="88" y2="7" />
-        <line x1="77" y1="16" x2="85" y2="16" />
-        <line x1="77" y1="25" x2="88" y2="25" />
-      </g>
-      <rect
-        x="94"
-        y="21"
-        width="3.5"
-        height="3.5"
-        rx="0.75"
-        fill="var(--amber)"
+      <path
+        d="M21 2H357C367.493 2 376 10.5066 376 21V125C376 135.493 367.493 144 357 144H21C10.5066 144 2 135.493 2 125V21C2 10.5066 10.5066 2 21 2Z"
+        fill="#FFFFFF"
+        strokeWidth="4"
+        stroke="#1E1E1E"
       />
+      <path
+        d="M46.2 98H35.35C34.4633 98 33.81 97.8133 33.39 97.44C33.0167 97.02 32.83 96.3667 32.83 95.48V50.12C32.83 49.2333 33.0167 48.6033 33.39 48.23C33.81 47.81 34.4633 47.6 35.35 47.6H46.2C47.0867 47.6 47.7167 47.81 48.09 48.23C48.51 48.6033 48.72 49.2333 48.72 50.12V65.31H60.41V50.12C60.41 49.2333 60.5967 48.6033 60.97 48.23C61.39 47.81 62.0433 47.6 62.93 47.6H73.78C74.6667 47.6 75.2967 47.81 75.67 48.23C76.09 48.6033 76.3 49.2333 76.3 50.12V95.48C76.3 96.3667 76.09 97.02 75.67 97.44C75.2967 97.8133 74.6667 98 73.78 98H62.93C62.0433 98 61.39 97.8133 60.97 97.44C60.5967 97.02 60.41 96.3667 60.41 95.48V79.94H48.72V95.48C48.72 96.3667 48.51 97.02 48.09 97.44C47.7167 97.8133 47.0867 98 46.2 98ZM114.365 98H96.1652C95.2786 98 94.5319 97.8367 93.9252 97.51C93.3652 97.1833 92.9219 96.5767 92.5952 95.69L85.7352 78.54C85.3152 77.5133 84.9652 76.6267 84.6852 75.88C84.4052 75.0867 84.1719 74.34 83.9852 73.64C83.7986 72.94 83.6586 72.2167 83.5652 71.47C83.5186 70.6767 83.4952 69.72 83.4952 68.6V50.12C83.4952 49.2333 83.6819 48.6033 84.0552 48.23C84.4752 47.81 85.1286 47.6 86.0152 47.6H97.1452C98.0319 47.6 98.7086 47.81 99.1752 48.23C99.6419 48.6033 99.8752 49.2333 99.8752 50.12V69.44C99.8752 69.9067 99.9219 70.3733 100.015 70.84C100.109 71.3067 100.249 71.7967 100.435 72.31L103.725 82.11C103.865 82.5767 104.029 82.9033 104.215 83.09C104.402 83.23 104.682 83.3 105.055 83.3H105.825C106.199 83.3 106.479 83.23 106.665 83.09C106.852 82.9033 107.015 82.5767 107.155 82.11L110.445 72.24C110.632 71.7267 110.772 71.2367 110.865 70.77C110.959 70.3033 111.005 69.8367 111.005 69.37V50.12C111.005 49.2333 111.192 48.6033 111.565 48.23C111.985 47.81 112.639 47.6 113.525 47.6H124.515C125.402 47.6 126.032 47.81 126.405 48.23C126.825 48.6033 127.035 49.2333 127.035 50.12V68.6C127.035 69.72 126.989 70.6767 126.895 71.47C126.849 72.2167 126.732 72.94 126.545 73.64C126.359 74.34 126.125 75.0867 125.845 75.88C125.565 76.6267 125.215 77.5133 124.795 78.54L117.935 95.69C117.609 96.5767 117.142 97.1833 116.535 97.51C115.975 97.8367 115.252 98 114.365 98ZM169.278 98H136.798C135.911 98 135.258 97.8133 134.838 97.44C134.465 97.02 134.278 96.3667 134.278 95.48V50.12C134.278 49.2333 134.465 48.6033 134.838 48.23C135.258 47.81 135.911 47.6 136.798 47.6H169.278C170.165 47.6 170.795 47.81 171.168 48.23C171.588 48.6033 171.798 49.2333 171.798 50.12V58.31C171.798 59.1967 171.588 59.85 171.168 60.27C170.795 60.6433 170.165 60.83 169.278 60.83H149.958V66.22H163.608C164.495 66.22 165.125 66.43 165.498 66.85C165.918 67.2233 166.128 67.8533 166.128 68.74V76.23C166.128 77.1167 165.918 77.77 165.498 78.19C165.125 78.5633 164.495 78.75 163.608 78.75H149.958V84.77H169.278C170.165 84.77 170.795 84.98 171.168 85.4C171.588 85.7733 171.798 86.4033 171.798 87.29V95.48C171.798 96.3667 171.588 97.02 171.168 97.44C170.795 97.8133 170.165 98 169.278 98Z"
+        fill="#1E1E1E"
+      />
+      <rect x="278" y="14" width="63" height="118" fill="url(#pattern0_2027_498)" />
+      <defs>
+        <pattern
+          id="pattern0_2027_498"
+          patternContentUnits="objectBoundingBox"
+          width="1"
+          height="1"
+        >
+          <use
+            xlinkHref="#image0_2027_498"
+            href="#image0_2027_498"
+            transform="matrix(0.00401074 0 0 0.00214133 -0.00134258 0)"
+          />
+        </pattern>
+        <image
+          id="image0_2027_498"
+          width="250"
+          height="467"
+          preserveAspectRatio="none"
+          xlinkHref="data:image/png;base64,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"
+          href="data:image/png;base64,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"
+        />
+      </defs>
     </svg>
   );
 }
@@ -205,7 +174,7 @@ function Header() {
     <header className="site-header">
       <div className="header-inner">
         <Link className="brand" to="/" aria-label="HVE — home">
-          <HveLogo />
+          <img src="/hve-blocks-sketch.png" alt="" />
         </Link>
         <nav className="site-nav" aria-label="Primary navigation">
           <NavLink
@@ -230,116 +199,29 @@ function Header() {
 
 function Footer() {
   return (
-    <footer className="site-footer">
-      <div className="footer-telemetry-bar">
-        <span className="telemetry-item">
-          <i className="status-dot" /> SYS_CHANNEL // DIRECT CONNECT
-        </span>
-        <span className="telemetry-item">
-          TORONTO, CA [EASTERN TIME · UTC-4]
-        </span>
-        <span className="telemetry-item">
-          <i className="status-dot" /> LIVE TELEMETRY · 24ms
-        </span>
-      </div>
-
+    <footer className="site-footer minimal-footer">
       <div className="footer-stage">
+        <svg className="footer-cta-outline" viewBox="0 0 1000 220" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M22 20C45 14 112 18 174 16L825 16C888 17 942 13 975 21 981 24 978 47 980 76L978 151C977 175 981 195 970 198 920 204 859 198 800 201L190 199C125 198 68 204 27 197 18 195 22 174 20 145L22 76C23 48 18 29 22 20Z" />
+          <path d="M26 23C93 19 131 21 188 20L816 20C885 21 925 18 971 24M24 191C89 196 132 194 193 195L805 197C873 195 928 199 973 193" />
+        </svg>
         <div className="footer-cta-wrap">
-          <h3>
-            Ideas are better in <em>production.</em>
-          </h3>
-          <p>
-            Focused on high-impact product leadership, 0 to 1 platform
-            initiatives, and complex technical challenges.
-          </p>
-          <Link className="button button-amber footer-cta-btn" to="/contact">
-            Start a conversation <Arrow />
-          </Link>
-        </div>
-        <div className="signal-line" aria-hidden="true">
-          {[
-            { step: "01", label: "DISCOVER" },
-            { step: "02", label: "FRAME" },
-            { step: "03", label: "BUILD" },
-            { step: "04", label: "SHIP" },
-            { step: "05", label: "LEARN" },
-          ].map((item) => (
-            <span key={item.label} className="signal-step">
-              <small>{item.step}</small>
-              <b>{item.label}</b>
-            </span>
-          ))}
-          <svg className="timeline-runner" viewBox="0 0 48 48">
-            <path
-              className="dino-body"
-              d="M5 24h5v5h5v4h5v4h5v-5h5v-5h4V9h-4V5H17v4h-4v15H9v-5H5zm17-14h4v4h-4z"
-            />
-            <path className="dino-leg dino-leg-a" d="M16 35h6v9h-5v-5h-4z" />
-            <path className="dino-leg dino-leg-b" d="M25 34h6v10h-5v-6h-4z" />
-          </svg>
-        </div>
-      </div>
-
-      <div className="footer-grid">
-        <div className="footer-col">
-          <small className="footer-col-num">CONTACT</small>
-          <a className="footer-strong" href="mailto:heyhayssem@gmail.com">
-            heyhayssem@gmail.com
+          <h3>Have a product challenge?</h3>
+          <a className="button button-amber footer-cta-btn" href="mailto:heyhayssem@gmail.com">
+            Get in touch
           </a>
-          <p>Ideas are better in production.</p>
-          <p>Toronto · Eastern Time</p>
-          <span className="footer-status-pill">
-            <i className="status-dot" /> OPEN FOR DISCUSSION
-          </span>
-        </div>
-        <div className="footer-col">
-          <small className="footer-col-num">ELSEWHERE</small>
-          <div className="footer-link-list">
-            <a
-              href="https://github.com/cuitlazotlac"
-              target="_blank"
-              rel="noreferrer"
-            >
-              GitHub <Arrow />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/hayssem-elsayed/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              LinkedIn <Arrow />
-            </a>
-            <a
-              href="https://www.behance.net/cuitlazotlac"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Behance <Arrow />
-            </a>
-            <a
-              href="https://codepen.io/cuitlazotlac"
-              target="_blank"
-              rel="noreferrer"
-            >
-              CodePen <Arrow />
-            </a>
-          </div>
-        </div>
-        <div className="footer-col">
-          <small className="footer-col-num">DOMAIN &amp; PRACTICE</small>
-          <p>Technical Product Leadership</p>
-          <div className="footer-tags">
-            <span>[PLATFORMS]</span>
-            <span>[APIs &amp; DATA]</span>
-            <span>[AI WORKFLOWS]</span>
-            <span>[0 TO 1 PRODUCTS DEVELOPMENT]</span>
-          </div>
         </div>
       </div>
-
       <div className="footer-bottom">
         <span>© {new Date().getFullYear()} Hayssem Vazquez-Elsayed</span>
-        <span>Senior Product Manager</span>
+        <div className="footer-socials">
+          <a href="https://github.com/cuitlazotlac" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <img src="/github-sketch.png" alt="GitHub" />
+          </a>
+          <a href="https://www.linkedin.com/in/hayssem-elsayed/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <img src="/linkedin-sketch.png" alt="LinkedIn" />
+          </a>
+        </div>
       </div>
     </footer>
   );
@@ -398,7 +280,7 @@ function HeroArchitecture() {
     },
     {
       id: "02",
-      tag: "0→1 HARDENED",
+      tag: "0 TO 1 HARDENED",
       title: "From 0 to 1 to Hardened Systems",
       role: "Senior PM @Luxor Technology",
       status: "VERIFIED",
@@ -447,15 +329,12 @@ function HeroArchitecture() {
       <div className="hero-arch-top">
         <div className="arch-top-left">
           <span className="arch-dots">● ● ●</span>
-          <span className="arch-system-title">
-            SYSTEMS ARCHITECTURE // PRODUCT OPERATING MODEL
-          </span>
+          <span className="arch-system-title">PRODUCT OPERATING MODEL</span>
         </div>
         <div className="arch-top-right">
           <span className="arch-badge">
             <i className="status-dot" /> LIVE PLATFORM TELEMETRY
           </span>
-          <span className="arch-loc">TORONTO [EST]</span>
         </div>
       </div>
 
@@ -475,9 +354,7 @@ function HeroArchitecture() {
               type="button"
             >
               <div className="arch-tab-header">
-                <span className="arch-tab-num">
-                  {vec.id} // {vec.tag}
-                </span>
+                <span className="arch-tab-num">{vec.tag}</span>
                 <span className="arch-tab-status">{vec.status}</span>
               </div>
               <strong className="arch-tab-title">{vec.title}</strong>
@@ -565,202 +442,22 @@ function Hero() {
       </div>
 
       <div className="hero-grid">
-        <h1>
-          I build products for people
-          <br />
-          <em>and the technical systems behind them.</em>
-        </h1>
-        <div className="hero-copy">
-          <p>
-            Senior Product Manager specializing in developer infrastructure,
-            compute platforms, and 0 to 1 products. Grounded in technical
-            architecture, clear evidence, and systems that scale.
-          </p>
+        <div className="hero-heading">
+          <h1>
+            I build products and the systems behind them.
+          </h1>
           <div className="button-row">
-            <Link className="button button-amber" to="/about">
-              Explore Profile
-              <Arrow />
-            </Link>
             <Link className="button button-ghost" to="/contact">
-              Contact <Arrow />
+              Contact
+              <svg className="focus-doodle contact-button-doodle" viewBox="0 0 72 32" aria-hidden="true"><path d="M2 19c18-14 40-15 62-4M50 4l15 11-18 5" /></svg>
             </Link>
           </div>
         </div>
+        <div className="hero-copy">
+          <img className="hero-sketch" src="/hve-crane-sketch.png" alt="Grue dessinée à la main" />
+        </div>
       </div>
 
-      <HeroArchitecture />
-    </section>
-  );
-}
-
-function FocusSection() {
-  return (
-    <section className="focus-section">
-      <SectionRule label="FOCUSES" />
-      <div className="section-intro centered">
-        <h2>
-          Primarily <em>focused on</em>
-        </h2>
-        <p>
-          Product practice shaped by technical systems, clear evidence, and the
-          people using what ships.
-        </p>
-      </div>
-      <div className="track-grid">
-        {focusTracks.map((track, trackIndex) => (
-          <article
-            className={`track-card track-card-${trackIndex}`}
-            key={track.title}
-          >
-            <div className="track-card-corner" aria-hidden="true" />
-            <div className="track-card-head">
-              <span className="track-eyebrow">{track.eyebrow}</span>
-              <span className="track-status">
-                <i className="track-status-dot" />
-                ACTIVE
-              </span>
-            </div>
-
-            <div className="track-card-canvas" aria-hidden="true">
-              <div className="track-canvas-bar">
-                <span className="bar-dots">● ● ●</span>
-                <span className="bar-title">track_0{trackIndex + 1}.graph</span>
-              </div>
-              <svg className="track-isometric" viewBox="0 0 310 225">
-                {trackIndex === 0 && (
-                  <>
-                    <path
-                      className="iso-wire"
-                      d="M47 139 143 84 263 140 166 196Z M143 84v-34m-96 89v-34m216 35v-34m-97 90v-34"
-                    />
-                    <circle className="path-pulse" r="4">
-                      <animateMotion
-                        dur="4s"
-                        repeatCount="indefinite"
-                        path="M47 139 L143 84 L263 140 L166 196 Z"
-                      />
-                    </circle>
-                    <g className="iso-cube cube-a">
-                      <path className="iso-top" d="m62 91 43-25 43 21-44 26Z" />
-                      <path className="iso-left" d="m62 91 42 22v42l-42-22Z" />
-                      <path
-                        className="iso-right"
-                        d="m104 113 44-26v42l-44 26Z"
-                      />
-                    </g>
-                    <g className="iso-cube cube-b">
-                      <path
-                        className="iso-top"
-                        d="m155 118 34-20 34 17-35 20Z"
-                      />
-                      <path
-                        className="iso-left"
-                        d="m155 118 33 17v31l-33-17Z"
-                      />
-                      <path
-                        className="iso-right"
-                        d="m188 135 35-20v31l-35 20Z"
-                      />
-                    </g>
-                  </>
-                )}
-                {trackIndex === 1 && (
-                  <>
-                    <path
-                      className="iso-wire"
-                      d="m45 153 110-64 110 55-110 65Zm55-32v-39m55 7V45m55 76V82"
-                    />
-                    <line
-                      className="iso-connector"
-                      x1="155"
-                      y1="45"
-                      x2="155"
-                      y2="169"
-                    />
-                    {[0, 1, 2].map((level) => (
-                      <g
-                        className={`iso-layer layer-${level}`}
-                        key={level}
-                        transform={`translate(0 ${-level * 24})`}
-                      >
-                        <path
-                          className="iso-top"
-                          d="m76 129 79-46 79 39-79 47Z"
-                        />
-                        <path
-                          className="iso-left"
-                          d="m76 129 79 40v18l-79-40Z"
-                        />
-                        <path
-                          className="iso-right"
-                          d="m155 169 79-47v18l-79 47Z"
-                        />
-                      </g>
-                    ))}
-                    <circle className="path-pulse" r="4">
-                      <animateMotion
-                        dur="3.4s"
-                        repeatCount="indefinite"
-                        path="m45 153 L155 89 L265 144 L155 209 Z"
-                      />
-                    </circle>
-                  </>
-                )}
-                {trackIndex === 2 && (
-                  <>
-                    <path
-                      className="iso-wire"
-                      d="m39 164 54-31 58 29 58-34 62 31-119 55Zm54-31V75m58 87V48m58 80V82"
-                    />
-                    <path className="iso-conduit" d="M93 75 L151 48 L209 82" />
-                    <circle className="path-pulse" r="4">
-                      <animateMotion
-                        dur="3.6s"
-                        repeatCount="indefinite"
-                        path="M93 75 L151 48 L209 82 L151 48 Z"
-                      />
-                    </circle>
-                    {["93 75", "151 48", "209 82"].map((point, nodeIndex) => {
-                      const [x, y] = point.split(" ").map(Number);
-                      return (
-                        <g
-                          className={`iso-node node-${nodeIndex}`}
-                          key={point}
-                          transform={`translate(${x - 25} ${y})`}
-                        >
-                          <path
-                            className="iso-top"
-                            d="m0 14 25-14 25 13-25 14Z"
-                          />
-                          <path className="iso-left" d="m0 14 25 13v28L0 42Z" />
-                          <path
-                            className="iso-right"
-                            d="m25 27 25-14v28L25 55Z"
-                          />
-                        </g>
-                      );
-                    })}
-                  </>
-                )}
-              </svg>
-            </div>
-
-            <div className="track-card-body">
-              <h3>{track.title}</h3>
-              <p>{track.copy}</p>
-            </div>
-
-            <div className="track-nodes">
-              {track.nodes.map(([label, value]) => (
-                <div className="track-node-badge" key={label}>
-                  <small>{label}</small>
-                  <b>{value}</b>
-                </div>
-              ))}
-            </div>
-          </article>
-        ))}
-      </div>
     </section>
   );
 }
@@ -980,21 +677,11 @@ function MetricsSection() {
 
 function CompanyLogo({ experience }) {
   const defaultImage = experience.defaultImage || "/company-dummy.png";
-  const hoverImage = experience.hoverImage || "/company-dummy-hover.png";
 
   return (
     <div className="company-logo" aria-label={`${experience.company} logo`}>
       {defaultImage ? (
-        <>
-          <img
-            className="company-logo-image default"
-            src={defaultImage}
-            alt=""
-          />
-          {hoverImage && (
-            <img className="company-logo-image hover" src={hoverImage} alt="" />
-          )}
-        </>
+        <img className="company-logo-image company-logo-sketch" src={defaultImage} alt="" />
       ) : (
         <span>{experience.logo}</span>
       )}
@@ -1092,47 +779,28 @@ function ToolsSection() {
 
 function ExperienceSection() {
   return (
-    <section className="experience-section">
-      <SectionRule label="Teams" />
-      <div className="section-intro">
-        <h2>
-          Where I&apos;ve <em>worked</em>
-        </h2>
-        <p>
-          From financial services and developer platforms to mining
-          infrastructure and founder-led experiments.
-        </p>
-      </div>
-      <div className="experience-grid">
+    <section className="experience-section minimal-experience">
+      <h2 className="experience-section-title">
+        Experience
+        <svg className="experience-doodle" viewBox="0 0 56 42" aria-hidden="true">
+          <path d="M3 25c5-1 6-12 12-13s7 12 13 10 8-13 14-12 6 14 12 12" />
+          <path d="M4 28c6-2 7-10 12-10s7 11 12 8 8-12 14-11 7 12 12 10" />
+        </svg>
+      </h2>
+      <div className="experience-rows">
         {experiences.map((experience) => (
-          <article className="experience-card" key={experience.company}>
-            <div className="experience-card-corner" aria-hidden="true" />
-            <div className="experience-card-head">
-              <CompanyLogo experience={experience} />
-              <div className="experience-status-badge">
-                {experience.status === "CURRENT" ? (
-                  <span className="exp-live">
-                    <i className="status-dot" /> ACTIVE
-                  </span>
-                ) : (
-                  <span className="exp-period">{experience.period}</span>
-                )}
+          <article className="experience-row" key={experience.company}>
+            <div className="experience-row-logo"><CompanyLogo experience={experience} /></div>
+            <div className="experience-row-main">
+              <div className="experience-row-heading">
+                <h2>{experience.company}</h2>
+                <span>{experience.role}</span>
+                <time>{experience.period}</time>
               </div>
-            </div>
-            <div className="experience-card-body">
-              <small className="experience-index">
-                {experience.index} · TEAM
-              </small>
-              <h3>{experience.company}</h3>
-              <span className="experience-role">{experience.role}</span>
               <p>{experience.copy}</p>
-            </div>
-            <div className="experience-tags">
-              {experience.tags.map((tag) => (
-                <span className="exp-tag" key={tag}>
-                  {tag}
-                </span>
-              ))}
+              <div className="experience-row-tags">
+                {experience.tags.map((tag) => <span key={tag}>{tag}</span>)}
+              </div>
             </div>
           </article>
         ))}
@@ -1145,9 +813,6 @@ export function HomePage() {
   return (
     <>
       <Hero />
-      <FocusSection />
-      <MetricsSection />
-      <ToolsSection />
       <ExperienceSection />
     </>
   );
@@ -1156,194 +821,16 @@ export function HomePage() {
 export function ProfilePage() {
   return (
     <>
-      <section className="profile-opening page-pad">
-        <div className="portrait-hud">
-          <div className="portrait-hud-top">
-            <span>[OPERATOR // IDENTITY]</span>
-            <span>
-              <i className="status-dot" /> ACTIVE · TORONTO [EDT]
-            </span>
-          </div>
-          <div className="portrait-media-wrap">
-            <img
-              className="profile-portrait"
-              src="/profile-placeholder.png"
-              alt="Profile portrait"
-            />
-            <div className="profile-shade" aria-hidden="true" />
-            <div className="hud-corner hud-tl" />
-            <div className="hud-corner hud-tr" />
-            <div className="hud-corner hud-bl" />
-            <div className="hud-corner hud-br" />
-          </div>
-          <div className="portrait-hud-bottom">
-            <span>SYS_ID: HVE-88 // PM</span>
-            <span>ROLE: SR_PRODUCT_MANAGER</span>
-          </div>
-        </div>
-
-        <div className="profile-lead-wrap">
-          <div className="profile-badge-row">
-            <span className="profile-spec-badge">EXP: 8+ YEARS</span>
-            <span className="profile-spec-badge">
-              FOCUS: PRODUCT DEVELOPMENT
-            </span>
-            <span className="profile-spec-badge">
-              DOMAINS: AI - DATA - DESIGN
-            </span>
-          </div>
-          <p className="profile-lead-copy">
-            I like building products, especially when the path from idea to
-            production isn’t obvious yet. Over the years, that’s taken me
-            through developer infrastructure, fintech, data, and Bitcoin,
-            working with teams to understand the problem, build something real,
-            and keep improving it once it’s in users’ hands.
-          </p>
-        </div>
-      </section>
-
-      <section className="profile-story profile-combined">
-        <SectionRule label="Profile" />
-        <div className="section-intro">
-          <h2>
-            Started by learning to build, moved into product, and kept the
-            <em> hands-on curiosity.</em>
-          </h2>
-          <p>
-            I like taking products from early questions to something real,
-            understanding the problem, making the trade-offs, shipping, and
-            learning from what happens next.
-          </p>
-        </div>
-
-        <div className="profile-journey-grid">
-          <article className="journey-card">
-            <div className="journey-card-corner" aria-hidden="true" />
-            <div className="journey-card-head">
-              <span className="journey-step">01 · ROOTS</span>
-              <span className="journey-status">FOUNDATION</span>
-            </div>
-            <h3>Learning to build</h3>
-            <p>
-              Grounded in software fundamentals and systems thinking. Knowing
-              how architecture, latency, and code actually execute gives clarity
-              when making hard engineering trade-offs.
-            </p>
-            <div className="journey-badges">
-              <span>[REASONING]</span>
-              <span>[CODE]</span>
-              <span>[SYSTEMS]</span>
-              <span>[DESIGN]</span>
-            </div>
-          </article>
-
-          <article className="journey-card">
-            <div className="journey-card-corner" aria-hidden="true" />
-            <div className="journey-card-head">
-              <span className="journey-step">02 · CRAFT</span>
-              <span className="journey-status">PRODUCT</span>
-            </div>
-            <h3>Products from 0 to 1</h3>
-            <p>
-              Bridging engineering reality and business impact. Unifying
-              discovery, user pain points, and strategic roadmaps into clear
-              product specs that teams can ship with confidence.
-            </p>
-            <div className="journey-badges">
-              <span>[STRATEGY]</span>
-              <span>[ROADMAPS]</span>
-              <span>[DISCOVERY]</span>
-              <span>[SIGNALS]</span>
-            </div>
-          </article>
-
-          <article className="journey-card">
-            <div className="journey-card-corner" aria-hidden="true" />
-            <div className="journey-card-head">
-              <span className="journey-step">03 · VELOCITY</span>
-              <span className="journey-status">EXECUTION</span>
-            </div>
-            <h3>Continious Development</h3>
-            <p>
-              When a prototype answers an open question faster than two weeks of
-              meetings, I&apos;ll still open the IDE, test the APIs directly, or
-              build the proof-of-concept myself.
-            </p>
-            <div className="journey-badges">
-              <span>[PROTOTYPES]</span>
-              <span>[PPRODUCTION]</span>
-            </div>
-          </article>
-        </div>
-
-        <SectionRule label="How I work" />
-        <div className="section-intro">
-          <h2>
-            Long story short,
-            <br />I make complexity <em>workable.</em>
-          </h2>
-          <p>
-            Connecting customer context, business outcomes, and technical
-            reality so teams can make confident decisions and ship useful work.
-          </p>
-        </div>
-
-        <div className="how-pillars">
-          <div className="how-pillar-card">
-            <div className="pillar-corner" aria-hidden="true" />
-            <div className="pillar-head">
-              <span className="pillar-phase">PHASE 01 - EVIDENCE</span>
-              <i className="status-dot" />
-            </div>
-            <h3>Context &amp; Discovery</h3>
-            <p>
-              Finding genuine signal across user interviews, behavior analytics,
-              and business outcomes before locking commitments.
-            </p>
-            <span className="pillar-metric">EVIDENCE &gt; ASSUMPTIONS</span>
-          </div>
-
-          <div className="how-pillar-card">
-            <div className="pillar-corner" aria-hidden="true" />
-            <div className="pillar-head">
-              <span className="pillar-phase">PHASE 02 - ALIGNMENT</span>
-              <i className="status-dot" />
-            </div>
-            <h3>Technical Reality</h3>
-            <p>
-              Partnering with engineering on all phases, system constraints, and
-              data models early to ensure what ships is resilient.
-            </p>
-            <span className="pillar-metric">RESILIENT ARCHITECTURE</span>
-          </div>
-
-          <div className="how-pillar-card">
-            <div className="pillar-corner" aria-hidden="true" />
-            <div className="pillar-head">
-              <span className="pillar-phase">PHASE 03 - VELOCITY</span>
-              <i className="status-dot" />
-            </div>
-            <h3>Execution &amp; Telemetry</h3>
-            <p>
-              Fast prototyping, pragmatic scope slicing, and closing feedback
-              loops immediately after deployment with real production telemetry.
-            </p>
-            <span className="pillar-metric">SHIPPING VELOCITY</span>
-          </div>
-        </div>
-
-        <div className="how-capabilities-wrap">
-          <small className="capabilities-label">
-            CORE CAPABILITIES & DOMAIN EXPERTISE
-          </small>
-          <div className="tag-row capabilities-tags">
-            <span>Product Strategy</span>
-            <span>Platforms &amp; Infrastructure</span>
-            <span>API Design</span>
-            <span>Data Systems</span>
-            <span>UX/UI Prototyping</span>
-            <span>AI &amp; LLM Workflows</span>
-          </div>
+      <section className="simple-profile page-pad">
+        <img className="profile-portrait" src="/hve-drawing.png" alt="Dessin à la main de Hayssem" />
+        <div>
+          <h1>A little about me<span className="hand-period">.</span></h1>
+          <p>I’m Hayssem, a product manager working across developer infrastructure, fintech, data, and Bitcoin.</p>
+          <p>I bring product strategy and a hands-on technical approach to help teams turn complex systems into useful products.</p>
+          <Link className="text-link" to="/contact">
+            Say hello
+            <svg className="focus-doodle contact-button-doodle" viewBox="0 0 72 32" aria-hidden="true"><path d="M2 19c18-14 40-15 62-4M50 4l15 11-18 5" /></svg>
+          </Link>
         </div>
       </section>
       <ExperienceSection />
@@ -1353,46 +840,16 @@ export function ProfilePage() {
 
 export function ContactPage() {
   return (
-    <section className="contact-page page-pad">
-      <SectionRule label="Contact" />
-      <div className="contact-grid">
-        <div>
-          <h1>
-            Let&apos;s <em>talk.</em>
-          </h1>
-          <p>
-            Always happy to meet new people, exchange ideas, or just have a good
-            conversation.
-          </p>
-        </div>
-        <div className="contact-links">
-          <a href="mailto:heyhayssem@gmail.com">
-            <ContactIcon type="email" />
-            <span>Email</span>
-            <strong>heyhayssem@gmail.com</strong>
-            <Arrow />
-          </a>
-          <a
-            href="https://www.linkedin.com/in/hayssem-elsayed/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <ContactIcon type="linkedin" />
-            <span>LinkedIn</span>
-            <strong>hayssem-elsayed</strong>
-            <Arrow />
-          </a>
-          <a
-            href="https://github.com/cuitlazotlac"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <ContactIcon type="github" />
-            <span>GitHub</span>
-            <strong>cuitlazotlac</strong>
-            <Arrow />
-          </a>
-        </div>
+    <section className="simple-contact page-pad">
+      <svg className="contact-doodle" viewBox="0 0 100 48" aria-hidden="true">
+        <path d="M3 32C23 10 52 7 82 15" />
+        <path d="M68 7c5 4 10 6 16 8-4 3-7 7-9 11" />
+      </svg>
+      <h1>Let’s talk<span className="hand-period">.</span></h1>
+      <p>Have a product or technical challenge in mind?</p>
+      <div className="simple-contact-links">
+        <a href="mailto:heyhayssem@gmail.com">Email <Arrow /></a>
+        <a href="https://www.linkedin.com/in/hayssem-elsayed/" target="_blank" rel="noreferrer">LinkedIn <Arrow /></a>
       </div>
     </section>
   );
