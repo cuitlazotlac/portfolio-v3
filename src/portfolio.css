@@ -915,3 +915,31 @@ main:has(.simple-contact) + .site-footer { margin-top:auto; }
   .experience-row-heading>span { font-size:14px; }
   .experience-row-heading time { width:100%; margin:0; font-size:12px; }
 }
+.profile-expertise { padding-top:24px; padding-bottom:12px; }
+.profile-expertise>h2 { display:flex; align-items:center; gap:10px; margin:0 0 12px; padding-bottom:12px; border-bottom:1px solid rgba(0,0,0,.14); color:#000; font-size:clamp(28px,4vw,40px); font-weight:600; letter-spacing:-.04em; }
+.profile-expertise-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(20px,4vw,56px); }
+.profile-expertise-list article { min-width:0; }
+.profile-expertise-list h3 { margin:0 0 8px; font-size:clamp(17px,2vw,22px); font-weight:600; letter-spacing:-.02em; }
+.profile-expertise-list p { max-width:340px; margin:0; font-size:15px; line-height:1.55; }
+.scroll-reveal { transform:translateY(16px); transition:opacity .6s ease,transform .6s ease; }
+.minimal-footer .footer-bottom>span { letter-spacing:0; }
+@media(max-width:700px) {
+  .profile-expertise { padding-top:22px; padding-bottom:4px; }
+  .profile-expertise-list { grid-template-columns:1fr; gap:20px; }
+  .profile-expertise-list p { max-width:520px; }
+  .simple-contact { padding-top:88px; padding-bottom:34px; }
+  .simple-contact .contact-doodle { width:64px; height:30px; margin:0 0 12px 8px; }
+  .simple-contact p { margin-bottom:20px; }
+  .minimal-footer .footer-bottom { align-items:center; gap:8px; }
+  .minimal-footer .footer-bottom>span { max-width:100%; font-size:12px; }
+}
+.profile-tools { padding:24px 0 42px; }
+.profile-tools>h2 { display:flex; align-items:center; gap:10px; margin:0 0 12px; padding-bottom:12px; border-bottom:1px solid rgba(0,0,0,.14); color:#000; font-size:clamp(28px,4vw,40px); font-weight:600; letter-spacing:-.04em; }
+.profile-tools-list { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px 28px; }
+.profile-tools-list>div { display:flex; flex-direction:column; gap:3px; }
+.profile-tools-list strong { font-size:17px; font-weight:600; }
+.profile-tools-list span { font-size:13px; }
+@media(max-width:700px) {
+  .profile-tools { padding:20px 0 32px; }
+  .profile-tools-list { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 20px; }
+}

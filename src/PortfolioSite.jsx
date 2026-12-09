@@ -213,7 +213,7 @@ function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <span>© {new Date().getFullYear()} Hayssem Vazquez-Elsayed</span>
+        <span>2026 Hayssem Vazquez-Elsayed - Hi from Toronto 🇨🇦</span>
         <div className="footer-socials">
           <a href="https://github.com/cuitlazotlac" target="_blank" rel="noreferrer" aria-label="GitHub">
             <img src="/github-sketch.png" alt="GitHub" />
@@ -447,8 +447,8 @@ function Hero() {
             I build products and the systems behind them.
           </h1>
           <div className="button-row">
-            <Link className="button button-ghost" to="/contact">
-              Contact
+            <Link className="button button-ghost" to="/about">
+              Check my profile
               <svg className="focus-doodle contact-button-doodle" viewBox="0 0 72 32" aria-hidden="true"><path d="M2 19c18-14 40-15 62-4M50 4l15 11-18 5" /></svg>
             </Link>
           </div>
@@ -809,6 +809,76 @@ function ExperienceSection() {
   );
 }
 
+const expertiseItems = [
+  {
+    title: "Product Management",
+    description: "6+ years of experience working on high-impact products for users and developers, including web applications, APIs, and SDKs.",
+  },
+  {
+    title: "Interface Design",
+    description: "I work with users to gather feedback and shape ideas through sketches, prototypes, and wireframes.",
+  },
+  {
+    title: "Data Analysis",
+    description: "I use qualitative and quantitative data to understand problems and guide product decisions.",
+  },
+];
+
+function ExpertiseSection() {
+  return (
+    <section className="profile-expertise">
+      <h2 className="experience-section-title">
+        Expertise
+        <svg className="experience-doodle" viewBox="0 0 56 42" aria-hidden="true">
+          <path d="M3 25c5-1 6-12 12-13s7 12 13 10 8-13 14-12 6 14 12 12" />
+          <path d="M4 28c6-2 7-10 12-10s7 11 12 8 8-12 14-11 7 12 12 10" />
+        </svg>
+      </h2>
+      <div className="profile-expertise-list">
+        {expertiseItems.map((item) => (
+          <article key={item.title}>
+            <h3>{item.title}</h3>
+            <p>{item.description}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+const profileTools = [
+  ["React", "Framework"],
+  ["SQL", "Query"],
+  ["APIs", "Protocols"],
+  ["Amplitude", "Insights"],
+  ["PostHog", "Analytics"],
+  ["Figma", "Design"],
+  ["Claude", "AI / LLM"],
+  ["NotebookLM", "Research"],
+];
+
+function ProfileToolsSection() {
+  return (
+    <section className="profile-tools">
+      <h2 className="experience-section-title">
+        Tools I use
+        <svg className="experience-doodle" viewBox="0 0 56 42" aria-hidden="true">
+          <path d="M3 25c5-1 6-12 12-13s7 12 13 10 8-13 14-12 6 14 12 12" />
+          <path d="M4 28c6-2 7-10 12-10s7 11 12 8 8-12 14-11 7 12 12 10" />
+        </svg>
+      </h2>
+      <div className="profile-tools-list">
+        {profileTools.map(([name, category]) => (
+          <div key={name}>
+            <strong>{name}</strong>
+            <span>{category}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 export function HomePage() {
   return (
     <>
@@ -833,6 +903,8 @@ export function ProfilePage() {
           </Link>
         </div>
       </section>
+      <ExpertiseSection />
+      <ProfileToolsSection />
       <ExperienceSection />
     </>
   );
